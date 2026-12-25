@@ -1,0 +1,70 @@
+.hero-creaciones{
+
+    position:relative;
+
+    height:65vh;
+
+    min-height:550px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.overlay{
+    position:absolute;
+
+    inset:0;
+    
+    background:rgba(0,0,0,.25);
+}
+
+
+.hero-creaciones-content{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    color: black;
+
+}
+
+.hero-creaci0ones span{
+
+    letter-spacing:6px;
+
+    color: white;
+
+}
+
+.hero-creaciones h1{
+
+    font-size:5.5rem;
+
+    margin:15px 0;
+
+    font-weight:300;
+
+    letter-spacing:8px;
+
+    color: black;
+
+}
+
+.hero-creaciones p{
+
+    letter-spacing: 1.2px;
+
+    color: black;
+
+}

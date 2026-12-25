@@ -1,0 +1,84 @@
+.navbar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:22px 70px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:rgba(250,248,246,.85);
+
+    backdrop-filter:blur(12px);
+
+    z-index:1000;
+
+    box-sizing:border-box;
+
+    border-bottom:1px solid rgba(0,0,0,.06);
+
+}
+
+.logo a{
+
+    display:flex;
+
+    flex-direction:column;
+
+    text-decoration:none;
+
+}
+
+.logo-mara{
+
+    font-size:2rem;
+
+    letter-spacing:8px;
+
+    color:#444;
+
+}
+
+.logo-atelier{
+
+    font-size:.75rem;
+
+    letter-spacing:5px;
+
+    color:#b698d1;
+
+}
+
+nav{
+
+    display:flex;
+
+    gap:45px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#555;
+
+    transition:.3s;
+
+    font-size:.95rem;
+
+}
+
+nav a:hover{
+
+    color:#B698D1;
+
+}

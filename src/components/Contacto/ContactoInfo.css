@@ -1,0 +1,85 @@
+.info-contacto{
+
+    flex:1;
+
+    padding:50px;
+
+}
+
+.info-contacto h2{
+
+    font-size:3rem;
+
+    font-weight:300;
+
+    color:#4A4542;
+
+    margin-bottom:30px;
+
+}
+
+.descripcion{
+
+    color:#666;
+
+    line-height:1.9;
+
+    margin-bottom:50px;
+
+}
+
+.datos{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.dato{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.dato:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.dato span{
+
+    font-size:2rem;
+
+}
+
+.dato h3{
+
+    margin-bottom:5px;
+
+    color:#4A4542;
+
+}
+
+.dato p{
+
+    color:#777;
+
+}

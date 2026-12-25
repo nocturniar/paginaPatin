@@ -1,0 +1,77 @@
+.historia-taller{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    padding:120px 30px;
+
+}
+
+.titulo{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.titulo span{
+
+    color:#B698D1;
+
+    letter-spacing:5px;
+
+    font-size:.8rem;
+
+}
+
+.titulo h2{
+
+    margin-top:20px;
+
+    font-size:3.5rem;
+
+    font-weight:300;
+
+    color:#333;
+
+}
+
+.imagen{
+
+    margin-bottom:70px;
+
+}
+
+.imagen img{
+
+    width:100%;
+
+    border-radius:24px;
+
+    display:block;
+
+}
+
+.texto{
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+.texto p{
+
+    font-size:1.1rem;
+
+    line-height:2;
+
+    color:#666;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+}

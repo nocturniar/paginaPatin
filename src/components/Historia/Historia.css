@@ -1,0 +1,101 @@
+.historia{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:90px;
+
+    padding:120px 10%;
+
+    background:#FAF8F6;
+
+}
+
+.historia-imagen{
+
+    flex:1;
+
+}
+
+.historia-imagen img{
+
+    width:100%;
+
+    border-radius:18px;
+
+    object-fit:cover;
+
+}
+
+.detalle{
+
+    color:#B698D1;
+
+    letter-spacing:5px;
+
+    font-size:.8rem;
+
+}
+
+.historia h2{
+
+    font-size:3.2rem;
+
+    color:#333;
+
+    margin:18px 0 30px;
+
+    line-height:1.2;
+
+}
+
+.historia p{
+
+    color:#666;
+
+    line-height:1.9;
+
+    margin-bottom:18px;
+
+}
+
+.btn-principal{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-top:35px;
+
+    padding:16px 40px;
+
+    border-radius:999px;
+
+    background:#B698D1;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+    letter-spacing:.5px;
+
+    transition:all .35s ease;
+
+}
+
+.btn-principal:hover{
+
+    background:#A984C5;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 30px rgba(182,152,209,.35);
+
+}

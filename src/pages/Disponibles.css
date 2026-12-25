@@ -1,0 +1,205 @@
+.disponibles {
+  background: #faf8f6;
+  min-height: 100vh;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.disponibles-hero {
+  text-align: center;
+  padding: 110px 20px 70px;
+}
+
+.disponibles-hero span {
+  color: #b69ac7;
+  letter-spacing: 5px;
+  font-size: 0.75rem;
+}
+
+.disponibles-hero h1 {
+  font-size: 4rem;
+  font-weight: 300;
+  margin: 15px 0;
+}
+
+.disponibles-hero p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+  color: #555;
+}
+
+
+/* =========================
+   PRODUCTOS
+========================= */
+
+.productos {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 30px 100px;
+}
+
+.productos-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 35px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.producto-card {
+  background: white;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  border: 1px solid #eee;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   IMAGEN
+========================= */
+
+.producto-imagen {
+  width: 100%;
+  height: 390px;
+
+  overflow: hidden;
+
+  background: #eee;
+}
+
+.producto-imagen img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: transform 0.6s ease;
+}
+
+.producto-card:hover .producto-imagen img {
+  transform: scale(1.04);
+}
+
+
+/* =========================
+   INFO
+========================= */
+
+.producto-info {
+  padding: 25px;
+}
+
+.producto-categoria {
+  color: #b69ac7;
+
+  text-transform: uppercase;
+
+  letter-spacing: 3px;
+
+  font-size: 0.65rem;
+}
+
+.producto-info h2 {
+  font-weight: 400;
+
+  font-size: 1.35rem;
+
+  margin: 10px 0;
+}
+
+.producto-info p {
+  color: #777;
+
+  font-size: 0.9rem;
+
+  line-height: 1.6;
+}
+
+.producto-info strong {
+  display: block;
+
+  font-size: 1.25rem;
+
+  margin: 20px 0;
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.producto-info button {
+  width: 100%;
+
+  border: none;
+
+  background: #2f2d31;
+
+  color: white;
+
+  padding: 13px;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.producto-info button:hover {
+  background: #b69ac7;
+}
+
+
+/* =========================
+   SIN PRODUCTOS
+========================= */
+
+.sin-productos {
+  text-align: center;
+
+  padding: 100px 20px;
+}
+
+.sin-productos h2 {
+  font-size: 2rem;
+
+  font-weight: 300;
+}
+
+.sin-productos p {
+  color: #777;
+}
+
+.cargando {
+  text-align: center;
+
+  padding: 150px 20px;
+}

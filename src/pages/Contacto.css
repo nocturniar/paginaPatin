@@ -1,0 +1,13 @@
+.contacto-contenido{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    padding:80px 20px;
+
+    display:flex;
+
+    gap:60px;
+
+}
