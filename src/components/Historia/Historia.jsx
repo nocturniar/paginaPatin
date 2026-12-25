@@ -8,15 +8,6 @@ function Historia() {
 
         <section className="historia">
 
-            <div className="historia-imagen">
-
-                <img
-                    src={historiaImg}
-                    alt="Mara confeccionando un vestido"
-                />
-
-            </div>
-
             <div className="historia-texto">
 
                 <span className="detalle">

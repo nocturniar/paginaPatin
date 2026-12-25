@@ -1,5 +1,7 @@
+
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { useEffect, useState } from "react";
+
 import Loader from "./components/Loader/Loader";
 import Scroll from "./components/Scroll";
 import Taller from "./pages/Taller";
@@ -9,37 +11,37 @@ import Navbar from "./components/Navbar/Navbar";
 import Contacto from "./pages/Contacto";
 import Footer from "./components/Footer/Footer";
 
-
-
 function App() {
-  const [loading, setLoading] = useState(true);
-  useEffect(() => {
-    const timer = setTimeout(() => {setLoading(false);},5000);
-    return () => clearTimeout(timer);
+    const [loading, setLoading] = useState(true);
 
-  },[]);
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            setLoading(false);
+        }, 5300);
 
-  if(loading){
-     return <Loader />;
-  }
-  
-  return (
-    <BrowserRouter>
-      
-      <Scroll />
+        return () => clearTimeout(timer);
+    }, []);
 
-      <Navbar />
+    return (
+        <>
+            {loading && <Loader />}
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/taller" element={<Taller />} />
-        <Route path="/colecciones" element={<Creaciones />} />
-        <Route path="/contacto" element={<Contacto />} />
-      </Routes>
+            <BrowserRouter>
+                <Scroll />
 
-      <Footer />
-    </BrowserRouter>
-  );
+                <Navbar />
+
+                <Routes>
+                    <Route path="/" element={<Home />} />
+                    <Route path="/taller" element={<Taller />} />
+                    <Route path="/colecciones" element={<Creaciones />} />
+                    <Route path="/contacto" element={<Contacto />} />
+                </Routes>
+
+                <Footer />
+            </BrowserRouter>
+        </>
+    );
 }
 
 export default App;

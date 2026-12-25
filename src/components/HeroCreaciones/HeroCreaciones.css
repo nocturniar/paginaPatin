@@ -1,70 +1,92 @@
-.hero-creaciones{
 
-    position:relative;
+.hero-creaciones {
+    position: relative;
+    width: 100%;
+    height: 65vh;
+    min-height: 550px;
 
-    height:65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-    min-height:550px;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    background-size:cover;
-
-    background-position:center;
-
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
 }
 
-.overlay{
-    position:absolute;
-
-    inset:0;
-    
-    background:rgba(0,0,0,.25);
+.hero-creaciones .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .35);
 }
 
-
-.hero-creaciones-content{
-
-    position:relative;
-
-    z-index:2;
-
-    text-align:center;
-
-    color: black;
-
-}
-
-.hero-creaci0ones span{
-
-    letter-spacing:6px;
-
+.hero-creaciones-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
     color: white;
-
+    width: 85%;
+    max-width: 750px;
 }
 
-.hero-creaciones h1{
-
-    font-size:5.5rem;
-
-    margin:15px 0;
-
-    font-weight:300;
-
-    letter-spacing:8px;
-
-    color: black;
-
+.hero-creaciones span {
+    letter-spacing: 6px;
+    color: white;
+    font-size: .9rem;
 }
 
-.hero-creaciones p{
+.hero-creaciones h1 {
+    font-size: 5.5rem;
+    margin: 15px 0;
+    font-weight: 300;
+    letter-spacing: 8px;
+    color: white;
+}
 
+.hero-creaciones p {
     letter-spacing: 1.2px;
+    color: white;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
 
-    color: black;
+/* CELULARES */
+@media (max-width: 768px) {
+
+    .hero {
+        height: 100svh;
+        min-height: 600px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 88%;
+        padding-top: 65px;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+        letter-spacing: 9px;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+        letter-spacing: 9px;
+        margin-top: 0;
+    }
+
+    .subtitle {
+        font-size: .85rem;
+    }
+
+    .description {
+        font-size: .95rem;
+        line-height: 1.6;
+        margin-top: 25px;
+    }
+
 
 }
